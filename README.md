@@ -376,3 +376,4 @@ const friends = ['Bob', 'Tony', 'Tanya']
 
 /* MY COMMENT x1*/
 /* MY COMMENT x2*/
+/* MY COMMENT x3*/
