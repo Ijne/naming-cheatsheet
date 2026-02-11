@@ -376,3 +376,4 @@ const friends = ['Bob', 'Tony', 'Tanya']
 
 /* MY COMMENT IN BRANCH 2*/
 /* MY COMMENT IN BRANCH 2*/
+/* MY COMMENT IN BRANCH 2*/
