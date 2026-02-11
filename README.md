@@ -373,7 +373,3 @@ const friend = ['Bob', 'Tony', 'Tanya']
 const friend = 'Bob'
 const friends = ['Bob', 'Tony', 'Tanya']
 ```
-
-/* MY COMMENT IN BRANCH 2*/
-/* MY COMMENT IN BRANCH 2*/
-/* MY COMMENT IN BRANCH 2*/
